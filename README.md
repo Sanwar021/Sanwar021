@@ -6,11 +6,11 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:040807,35:0A1F1C,70:114A3E,100:2DD4A7&text=Sanwar%20Islam&fontColor=EAF6F1&fontSize=48&fontAlignY=38&desc=ML%20Engineer%20%7C%20AI%20Researcher%20%7C%20Full-Stack%20Developer&descAlignY=58&descSize=15" width="100%" alt="Sanwar Islam Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:040807,35:0A1F1C,70:114A3E,100:2DD4A7&text=Md.%20Sanwarul%20Islam&fontColor=EAF6F1&fontSize=48&fontAlignY=38&desc=Software%20Engineer%20%7C%20AI%2FML%20Engineer%20%7C%20Researcher&descAlignY=58&descSize=15" width="100%" alt="Md. Sanwarul Islam — Software Engineer, AI/ML Engineer and Researcher" />
 
 <br/>
 
-<a href="https://sanwarul-ai-folio.vercel.app/">
+<a href="https://md-sanwarul-islam.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-2DD4A7?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0A1F1C" alt="Portfolio"/>
 </a>
 <a href="https://github.com/Sanwar021">
@@ -25,7 +25,7 @@
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Sora&weight=600&size=22&duration=2600&pause=800&color=2DD4A7&center=true&vCenter=true&width=760&lines=Machine+Learning+Engineer+%26+AI+Researcher;Full-Stack+Developer+%7C+React+%7C+Go+%7C+PostgreSQL;Computer+Vision+%7C+Medical+AI+%7C+Deep+Learning;Published+Researcher+with+9+Papers" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Sora&weight=600&size=22&duration=2600&pause=800&color=2DD4A7&center=true&vCenter=true&width=760&lines=Software+Engineer+%7C+AI%2FML+Engineer+%7C+Researcher;Full-Stack+Engineering+%7C+React+%7C+TypeScript+%7C+Go;Computer+Vision+%7C+Medical+AI+%7C+Deep+Learning;Published+Researcher+with+9+Papers" alt="Software Engineer, AI/ML Engineer and Researcher" />
 
 </div>
 
@@ -35,19 +35,19 @@
 
 ## 👋 About Me
 
-I am **Sanwar Islam**, a **Machine Learning Engineer, AI Researcher, and Full-Stack Developer** from Dhaka, Bangladesh.
+I am **Md. Sanwarul Islam**, also known professionally as **Sanwar Islam**, a Bangladesh-based **Software Engineer, AI/ML Engineer, and Researcher** with a Computer Science and Engineering background from East West University.
 
 My work focuses on **Computer Vision, Medical AI, Deep Learning, and real-world healthcare technology**. I have published **9 research papers** across **IEEE, Springer, and SCOPUS-indexed venues**, and I am currently building **Upasham Prescription**, a modern medical platform powered by full-stack engineering and AI-assisted healthcare workflows.
 
 ```yaml
-name: Sanwar Islam
+name: Md. Sanwarul Islam (Sanwar Islam)
 location: Dhaka, Bangladesh 🇧🇩
 institute: East West University
 department: Computer Science & Engineering
-focus: Machine Learning, Medical AI, Computer Vision, Full-Stack Development
-portfolio: sanwarul-ai-folio.vercel.app
+focus: Software Engineering, AI/ML Engineering, Computer Vision, Medical AI
+portfolio: md-sanwarul-islam.vercel.app
 github: Sanwar021
-status: Open to Remote ML / AI Roles
+status: Open to Software Engineering, AI/ML Engineering, and Research Roles
 ```
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:040807,50:2DD4A7,100:040807" width="100%"/>
@@ -236,8 +236,8 @@ status: Open to Remote ML / AI Roles
 
 <div align="center">
 
-<a href="https://sanwarul-ai-folio.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-sanwarul--ai--folio.vercel.app-2DD4A7?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0A1F1C" />
+<a href="https://md-sanwarul-islam.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-md--sanwarul--islam.vercel.app-2DD4A7?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0A1F1C" />
 </a>
 <a href="https://www.linkedin.com/in/sanwarislam17/">
   <img src="https://img.shields.io/badge/LinkedIn-sanwarislam17-2DD4A7?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A1F1C" />
